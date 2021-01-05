@@ -1,4 +1,3 @@
-# Titanic
 Este repositorio se corresponde al entregable de la práctica 2 de la asignatura de la UOC Tipología y Ciclo de Vida de los datos, del máster en Ciencia de datos, curso 2020-2021.
 
 El entregable consiste en un análisis del dataset sobre los pasajeros del Titanic, obtenido de Kaggle del siguiente concurso:
